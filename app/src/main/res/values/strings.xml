@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Namma-Yantra Share</string>
+    <string name="welcome">Welcome to Namma-Yantra Share</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="role_farmer">Farmer</string>
+    <string name="role_owner">Machine Owner</string>
+    <string name="search_hint">Search machinery...</string>
+    <string name="add_machine">Add Machine</string>
+    <string name="requests">Rental Requests</string>
+    <string name="chatbot">Agri AI Chatbot</string>
+    <string name="profile">Profile</string>
+</resources>

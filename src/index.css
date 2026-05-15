@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agri-green: #2E7D32;
+  --color-agri-light: #81C784;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+}
+
+.mobile-container {
+  @apply max-w-md mx-auto min-h-screen bg-white shadow-xl relative flex flex-col;
+}
+
+.card {
+  @apply bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden;
+}
+
+.btn-primary {
+  @apply bg-agri-green text-white px-4 py-2 rounded-xl font-medium active:scale-95 transition-transform disabled:opacity-50;
+}
+
+.bottom-nav {
+  @apply fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t border-gray-100 px-6 py-3 flex justify-between items-center z-50;
+}
